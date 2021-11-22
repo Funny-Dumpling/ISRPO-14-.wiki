@@ -21,4 +21,6 @@ Welcome to the ISRPO-14- wiki!
 3. добавлять/изменять/удалять новости на сайте;
 4. загружать на сайт графический материал (фото-видео изображения,
 5. различные файлы и т.п.).
-![Диаграмма вариантов использования](https://vk.com/away.php?utf=1&to=https%3A%2F%2Ftrello.com%2F1%2Fcards%2F6135bff7c8fe376d7e52c8c8%2Fattachments%2F6176da92dff31f77b4251eac%2Fdownload%2FDiagramFromHome.drawio)
+
+## Ссылка на скачивание изображение диаграммы Use Case ##
+https://trello.com/1/cards/6135bff7c8fe376d7e52c8c8/attachments/6176da92dff31f77b4251eac/download/DiagramFromHome.drawio
